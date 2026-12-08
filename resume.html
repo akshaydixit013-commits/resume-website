@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Student Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jquery.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Student Profile</h1><p>Resume &amp; Bio-data Website</p></header>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="resume.html" class="active" aria-current="page">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+  <main>
+    <section class="panel">
+      <h2>Resume</h2>
+      <h3>Akshay Dixit</h3><p>Computer Science Engineering Student | Bengaluru, Karnataka</p>
+      <h3>Career Objective</h3><p>To develop my technical skills and contribute to meaningful software projects while continuing to learn and grow as an engineer.</p>
+      <h3>Education</h3>
+      <table><thead><tr><th>Qualification</th><th>Institution</th><th>Year / Status</th></tr></thead><tbody>
+      <tr><td>B.E. (CSE)</td><td>Bangalore Institute of Technology</td><td>Pursuing</td></tr>
+      <tr><td>PUC / Class 12</td><td>Sri Chaitanya Techno School</td><td>Completed</td></tr>
+      <tr><td>SSLC / Class 10</td><td>Chetan Public School</td><td>Completed</td></tr>
+      </tbody></table>
+      <h3>Technical Skills</h3><div class="skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Java</span></div>
+      <h3>Academic Projects </h3><ul><li>Personal Profile Website</li><li>Student Registration Form</li><li>Farm2Fortune</li></ul>
+      <h3>Strengths</h3><p>Teamwork, communication and willingness to learn.</p>
+      <button id="printResume" class="no-print" type="button">Print Resume</button>
+    </section>
+  </main>
+  <footer>&copy; <span id="year">2026</span> Student Profile | Web Programming Assignment</footer>
+</body>
+</html>

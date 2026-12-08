@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio-data | Student Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jquery.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Student Profile</h1><p>Resume &amp; Bio-data Website</p></header>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html" class="active" aria-current="page">Bio-data</a>
+  </nav>
+  <main>
+    <section class="panel">
+      <h2>Bio-data</h2>
+      <table><tbody>
+        <tr><th scope="row">Full Name</th><td>Akshay Dixit</td></tr>
+        <tr><th scope="row">Date of Birth</th><td>13-04-2006</td></tr>
+        <tr><th scope="row">Gender</th><td>Male</td></tr>
+        <tr><th scope="row">Nationality</th><td>Indian</td></tr>
+        <tr><th scope="row">Languages Known</th><td>English, Kannada, Hindi</td></tr>
+        <tr><th scope="row">Qualification</th><td>B.E. – Computer Science and Engineering (pursuing)</td></tr>
+        <tr><th scope="row">Address</th><td>Bengaluru, Karnataka</td></tr>
+        <tr><th scope="row">Email</th><td>student@example.com</td></tr>
+      </tbody></table>
+      <h3>Hobbies</h3><p>Reading, coding and listening to music (sample).</p>
+      <button id="toggleDeclaration" class="no-print" type="button" aria-expanded="false" aria-controls="declaration">Show Declaration</button>
+      <p id="declaration" style="display:none">I declare that the information provided above is true to the best of my knowledge, once the sample details have been replaced.</p>
+    </section>
+  </main>
+  <footer>&copy; <span id="year">2026</span> Student Profile | Web Programming Assignment</footer>
+</body>
+</html>
